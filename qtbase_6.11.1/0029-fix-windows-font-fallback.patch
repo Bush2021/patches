@@ -1,8 +1,104 @@
 diff --git a/src/gui/text/windows/qwindowsfontdatabasebase.cpp b/src/gui/text/windows/qwindowsfontdatabasebase.cpp
-index 990f20fa447..45521370817 100644
+index 036c3c3..b0720dc 100644
 --- a/src/gui/text/windows/qwindowsfontdatabasebase.cpp
 +++ b/src/gui/text/windows/qwindowsfontdatabasebase.cpp
-@@ -1015,6 +1015,7 @@ QStringList QWindowsFontDatabaseBase::extraTryFontsForFamily(const QString &fami
+@@ -967,52 +967,75 @@ QString QWindowsFontDatabaseBase::familyForStyleHint(QFont::StyleHint styleHint)
+ 
+ static const char *other_tryFonts[] = {
+     "Arial",
+-    "MS UI Gothic",
+-    "Gulim",
+-    "SimSun",
+-    "PMingLiU",
++    "Yu Gothic UI",
++    "Meiryo UI",
++    "Yu Gothic",
++    "Meiryo",
++    "Malgun Gothic",
++    "Microsoft YaHei UI",
++    "Microsoft YaHei",
++    "Microsoft JhengHei UI",
++    "Microsoft JhengHei",
+     "Arial Unicode MS",
+     0
+ };
+ 
+ static const char *jp_tryFonts [] = {
+     "Yu Gothic UI",
+-    "MS UI Gothic",
++    "Meiryo UI",
++    "Yu Gothic",
++    "Meiryo",
+     "Arial",
+-    "Gulim",
+-    "SimSun",
+-    "PMingLiU",
++    "Malgun Gothic",
++    "Microsoft YaHei UI",
++    "Microsoft YaHei",
++    "Microsoft JhengHei UI",
++    "Microsoft JhengHei",
+     "Arial Unicode MS",
+     0
+ };
+ 
+ static const char *ch_CN_tryFonts [] = {
+-    "SimSun",
++    "Microsoft YaHei UI",
++    "Microsoft YaHei",
+     "Arial",
+-    "PMingLiU",
+-    "Gulim",
+-    "MS UI Gothic",
++    "Microsoft JhengHei UI",
++    "Microsoft JhengHei",
++    "Malgun Gothic",
++    "Yu Gothic UI",
++    "Meiryo UI",
++    "Yu Gothic",
++    "Meiryo",
+     "Arial Unicode MS",
+     0
+ };
+ 
+ static const char *ch_TW_tryFonts [] = {
+-    "PMingLiU",
++    "Microsoft JhengHei UI",
++    "Microsoft JhengHei",
+     "Arial",
+-    "SimSun",
+-    "Gulim",
+-    "MS UI Gothic",
++    "Microsoft YaHei UI",
++    "Microsoft YaHei",
++    "Malgun Gothic",
++    "Yu Gothic UI",
++    "Meiryo UI",
++    "Yu Gothic",
++    "Meiryo",
+     "Arial Unicode MS",
+     0
+ };
+ 
+ static const char *kr_tryFonts[] = {
+     "Malgun Gothic",
+-    "Gulim",
+     "Arial",
+-    "PMingLiU",
+-    "SimSun",
+-    "MS UI Gothic",
++    "Microsoft JhengHei UI",
++    "Microsoft JhengHei",
++    "Microsoft YaHei UI",
++    "Microsoft YaHei",
++    "Yu Gothic UI",
++    "Meiryo UI",
++    "Yu Gothic",
++    "Meiryo",
+     "Arial Unicode MS",
+     0
+ };
+@@ -1023,6 +1046,7 @@ QStringList QWindowsFontDatabaseBase::extraTryFontsForFamily(const QString &fami
  {
      QStringList result;
      if (!QFontDatabase::writingSystems(family).contains(QFontDatabase::Symbol)) {
